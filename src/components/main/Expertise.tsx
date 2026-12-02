@@ -30,7 +30,7 @@ function Expertise() {
         onViewportEnter={() => setCurrentSection("#expertise")}
         viewport={{ amount: 0.15, once: false }}
         id="expertise"
-        className="relative w-full h-150 md:h-[200%] overflow-x-clip overflow-y-hidden py-8 pt-16 md:pt-0 md:py-16 px-4 md:px-16 flex items-center"
+        className="relative w-full h-[120%] overflow-x-clip overflow-y-hidden py-8 pt-16 md:pt-0 md:py-16 px-4 md:px-16 flex items-center"
       >
         {/* Desktop */}
         <div className="w-full h-full hidden md:block overflow-x-clip">
@@ -52,7 +52,7 @@ function Expertise() {
         </div>
 
         {/* Mobile */}
-        <div className="w-full md:hidden block overflow-x-clip">
+        {/* <div className="w-full md:hidden hidden overflow-x-clip scale-125">
           <ContainerScroll 
              titleComponent={
               <div className="flex flex-col gap-2 pb-4">
@@ -67,6 +67,24 @@ function Expertise() {
              >
             <SkillScreen/>
           </ContainerScroll>
+        </div> */}
+
+        <div className="w-full h-full block md:hidden overflow-x-clip">
+          <MacbookScroll
+            title={
+              <div className="flex flex-col gap-4 pb-10 md:pb-24">
+                <span className="text-4xl text-white">
+                  Technical Stack // <AuroraText>スキル</AuroraText>
+                </span>
+                <span className="text-2xl text-gray-500">
+                  Scroll to open. Click the dock to explore.
+                </span>
+              </div>
+            }
+            color="space-black"
+            scale={0.8}
+            screen={<SkillScreen />}
+          />
         </div>
         
       </m.section>
