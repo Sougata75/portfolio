@@ -223,7 +223,7 @@ function BeyondTheCode() {
         whileInView="visible"
         viewport={{ amount: 0.15, once: false }}
         id="beyond"
-        className="relative w-full overflow-x-clip py-16 md:py-24 px-4 sm:px-10 md:px-16 flex flex-col items-center"
+        className="relative w-full overflow-x-clip py-16 md:py-24 px-4 md:px-16 flex flex-col items-center"
       >
         <div className="mb-10 w-full max-w-7xl text-center lg:text-left">
           <span className="font-mono text-xs uppercase tracking-[0.25em] text-neutral-500">

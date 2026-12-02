@@ -88,7 +88,7 @@ function Contact() {
       >
         <div className="flex h-full md:h-[50%] min-h-145 w-full md:w-[85%] flex-wrap rounded-3xl backdrop-blur-md">
           {/* Left Side: Contact Details */}
-          <div className="flex flex-col justify-between p-4 sm:p-10 w-full md:w-[50%] md:border-r md:border-neutral-800/80 lg:p-12">
+          <div className="flex flex-col justify-between p-4 w-full md:w-[50%] md:border-r md:border-neutral-800/80 lg:p-12">
             {/* Top: Header & Status */}
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-2">

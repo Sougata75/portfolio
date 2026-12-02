@@ -35,7 +35,7 @@ function MessageForm() {
   }
 
   return (
-    <div className="flex size-full flex-col justify-between p-6 sm:p-10 lg:p-12">
+    <div className="flex size-full flex-col justify-between p-6 lg:p-12">
       {/* Header (aligned to match the left Contact Details column) */}
       <div className="flex flex-col gap-3">
         <div className="flex items-center gap-2">

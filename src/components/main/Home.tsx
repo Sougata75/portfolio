@@ -60,7 +60,7 @@ function Home() {
         </div> */}
 
         {/* Foreground Hero Typography */}
-        <div className="relative z-10 w-full h-full flex flex-col justify-center px-6 sm:px-12 md:pl-20 lg:pl-40 pb-12 md:pb-20">
+        <div className="relative z-10 w-full h-full flex flex-col justify-center px-6 md:pl-20 lg:pl-40 pb-12 md:pb-20">
           <m.div variants={itemVariant}>
             <HyperText
               characterSet={KATAKANA_SET}

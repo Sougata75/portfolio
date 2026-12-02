@@ -40,7 +40,7 @@ function Info() {
         onViewportEnter={() => setCurrentSection("#info")}
         viewport={{ amount: 0.15, once: false }}
         id="info"
-        className="relative w-full min-h-full overflow-x-clip py-8 pt-16 md:pt-0 md:py-16 px-6 sm:px-10 md:px-16 flex items-center"
+        className="relative w-full min-h-full overflow-x-clip py-8 pt-16 md:pt-0 md:py-16 px-6 md:px-16 flex items-center"
       >
         {/* Vertical Japanese Watermark (matches Home.tsx) */}
         {/* <div

@@ -36,7 +36,7 @@ export default function Education() {
         onViewportEnter={() => setCurrentSection("#education")}
         viewport={{ amount: 0.15, once: false }}
         id="education"
-        className="relative w-full min-h-screen py-8 md:py-16 px-4 sm:px-8 md:px-16 flex items-center"
+        className="relative w-full min-h-screen py-8 md:py-16 px-2 md:px-16 flex items-center"
       >
         {/* Vertical Japanese Watermark (matches Home.tsx) */}
         {/* <div

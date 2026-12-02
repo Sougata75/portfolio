@@ -47,7 +47,7 @@ function Projects() {
         onViewportEnter={() => setCurrentSection("#projects")}
         viewport={{ amount: 0.15, once: false }}
         id="projects"
-        className="relative w-full min-h-screen bg-linear-to-t py-16 px-4 sm:px-8 md:px-16 flex flex-col gap-20 md:gap-30 justify-center"
+        className="relative w-full min-h-screen bg-linear-to-t py-16 px-4 md:px-16 flex flex-col gap-20 md:gap-30 justify-center"
       >
         <div className="w-full flex flex-col items-center gap-4 pt-10">
           <h2 className="text-white text-3xl md:text-4xl text-center">
