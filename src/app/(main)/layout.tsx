@@ -99,7 +99,7 @@ function layout({ children }: { children: React.ReactNode }) {
         <div className="w-[10%] hidden md:block h-full shrink-0">
           <Header />
         </div>
-        <div className="md:w-[90%] h-full min-h-0">{children}</div>
+        <div className="w-full md:w-[90%] h-full min-h-0">{children}</div>
       </div>
     </div>
   );
