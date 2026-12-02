@@ -30,7 +30,7 @@ function Expertise() {
         onViewportEnter={() => setCurrentSection("#expertise")}
         viewport={{ amount: 0.15, once: false }}
         id="expertise"
-        className="relative w-full h-[120%] overflow-x-clip overflow-y-hidden py-8 pt-16 md:pt-0 md:py-16 px-4 md:px-16 flex items-center"
+        className="relative w-full h-[120%] md:h-[200%] overflow-x-clip overflow-y-hidden py-8 pt-16 md:pt-0 md:py-16 px-4 md:px-16 flex items-center"
       >
         {/* Desktop */}
         <div className="w-full h-full hidden md:block overflow-x-clip">
