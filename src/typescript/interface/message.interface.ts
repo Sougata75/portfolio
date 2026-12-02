@@ -1,0 +1,15 @@
+export interface MessageFormData {
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+}
+
+export interface MessageInterface {
+  id: number;
+  created_at: string;
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+}
