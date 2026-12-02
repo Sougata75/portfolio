@@ -231,7 +231,7 @@ function Contact() {
           </div>
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-5 hidden items-center justify-center gap-3 font-mono text-lg tracking-wide text-neutral-400 md:flex">
+        <div className="pointer-events-none absolute inset-x-0 bottom-5 hidden items-center justify-center gap-3 font-mono text-sm tracking-wide text-neutral-400 md:flex">
           <span>© 2026 Sougata Bhunia</span>
           <span className="text-neutral-700">·</span>
           <span>Next.js, Tailwind &amp; Motion</span>
