@@ -7,5 +7,11 @@
         "bca":"Built a comprehensive foundation in software development, data structures, and modern programming languages—solidifying my core technical engineering skills and passion for designing scalable, user-centric web applications from the ground up.",
         "hs":"Engaged in advanced coursework that sharpened my logical reasoning and structured thinking—preparing me for higher studies in computer applications and cementing my early dedication to technology and systems architecture.",
         "sch":" Completed my secondary education here, building a strong academic foundation with a focus on analytical thinking. This early environment fostered my disciplined approach to problem-solving, serving as an essential stepping stone toward software engineering and computer applications."
+    },
+    "beyond": {
+        "dsc1":"Music is my daily reset between deep coding sessions. I appreciate studio-accurate, natural sound signatures with clear vocal layering and instrument separation—listening to high-resolution lossless audio and instrument-dense tracks to stay in flow.",
+        "dsc2":"From open-world driving sims to squad-based tactical matches, gaming sharpens split-second decision making, teamwork, and spatial awareness. I also enjoy manually tuning graphics settings to squeeze smooth, native high-FPS performance out of hardware.",
+        "dsc3":"Beyond programming languages, I actively study Japanese on the JLPT track—practicing kanji, grammar, and conversational fluency. Navigating multiple languages gives me a deeper perspective on building accessible, cross-cultural user experiences.",
+        "dsc4":"Emotional dramas and well-crafted fantasy anime inspire how I think about pacing, micro-interactions, and atmosphere. Great storytelling—just like great frontend engineering—is all about timing, contrast, and knowing when to keep things subtle."
     }
 }

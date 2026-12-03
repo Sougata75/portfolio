@@ -89,7 +89,7 @@ function Projects() {
                     mode="open"
                     finish="space-black"
                   />
-                  <div className="pointer-events-none select-none absolute bottom-32 sm:bottom-36 text-white text-4xl sm:text-5xl xl:text-6xl font-extrabold textShadow">
+                  <div className="pointer-events-none select-none absolute bottom-31.5 sm:bottom-36 text-white text-4xl sm:text-5xl xl:text-6xl font-extrabold textShadow">
                     プロジェクト
                   </div>
                 </div>

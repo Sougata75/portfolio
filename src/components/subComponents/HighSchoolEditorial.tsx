@@ -3,7 +3,7 @@ import { BookOpen, MapPin } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 
-const TAGS = ["Analytical Thinking", "Mathematics", "Problem Solving"];
+const TAGS = ["Analytical Thinking", "Computer Basics", "Problem Solving"];
 
 export default function HighSchoolEditorial() {
 

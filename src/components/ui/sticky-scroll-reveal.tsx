@@ -45,7 +45,7 @@ export const StickyScroll = ({
   return (
     <div
       ref={ref}
-      className="relative mx-auto flex h-[68vh] min-h-152 max-h-200 w-full md:max-w-[95%] justify-between gap-10 lg:gap-16 overflow-y-auto noBar rounded-3xl px-2 sm:px-10 lg:px-14 py-10 backdrop-blur-sm"
+      className="relative mx-auto flex h-[68vh] min-h-152 max-h-200 w-full md:max-w-[95%] justify-between gap-10 lg:gap-16 overflow-y-auto noBar rounded-3xl px-2 sm:px-10 lg:px-14 md:py-10 backdrop-blur-sm"
     >
       {/* Left Scrollable Narrative Column */}
       <div className="relative flex w-full lg:w-[46%] items-start">
@@ -79,7 +79,7 @@ export const StickyScroll = ({
               </div>
             </div>
           ))}
-          <div className="h-24 lg:h-44" />
+          {/* <div className="h-24 lg:h-44" /> */}
         </div>
       </div>
 
